@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 33% 98%;
+    --foreground: 224 48% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 48% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 48% 10%;
+    --primary: 224 84% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 90% 66%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 20% 95%;
+    --muted-foreground: 220 12% 44%;
+    --accent: 214 100% 96%;
+    --accent-foreground: 224 84% 42%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 24% 90%;
+    --input: 220 24% 90%;
+    --ring: 224 84% 55%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  .dashboard-grid {
+    background-image:
+      linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .glass-panel {
+    @apply border border-white/50 bg-white/80 shadow-panel backdrop-blur-xl;
+  }
+
+  .dark-panel {
+    background:
+      radial-gradient(circle at 18% 8%, rgba(59, 130, 246, 0.35), transparent 28%),
+      radial-gradient(circle at 85% 22%, rgba(124, 58, 237, 0.28), transparent 30%),
+      linear-gradient(135deg, #070b18 0%, #10182f 58%, #17112c 100%);
+  }
+}
