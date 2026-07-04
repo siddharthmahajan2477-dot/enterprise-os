@@ -7,7 +7,7 @@ RUN pip install --no-cache-dir -r backend/requirements.txt
 
 COPY backend backend
 COPY app.py app.py
-COPY .env.example .env.example
+
 
 EXPOSE 8000
 
